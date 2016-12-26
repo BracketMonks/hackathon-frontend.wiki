@@ -1,0 +1,4 @@
+# Scss or Sass ( Syntactically awesome style sheets) 
+
+Scss is a preprocessor for css , meaning this scss compiles to css. We use it because it has a nice feature that allows us to split the css into separate files and after compilation they compile to one css file that is **minified** (strips away spaces and comments with makes it lighter and faster). 
+There a number of tools similar to Scss like Less or Stylus , etc (google it). I cannot stress the importance of using one of these in todays dev world , even though css is evolving into something that dosen't need preprocesors , you still need them .
