@@ -9,15 +9,19 @@ I will pass this crash course using the terminal, for working with other softwar
 ## Cloning the project
 
 * got to the folder were you want to clone the project 
+
 `cd /work/myProjectName`
 
 * create a new folder ( or if you have already created a folder skip this step )
+
 `mkdir myProjectName`
 
 * enter the new folder 
+
 `cd myProjectName`
 
 * clone teh project in the folder
+
 `git clone **githuburl**`
 
 
